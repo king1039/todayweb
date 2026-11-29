@@ -102,7 +102,7 @@
       "code": "AU9999",
       "icon": "🟡",
       "name": "国内黄金",
-      "value": 783.3118129096101,
+      "value": 787.2820234681931,
       "change": null,
       "changePercent": null,
       "simple": "国际现货折算",
@@ -110,7 +110,7 @@
       "history": [],
       "historyLabels": [],
       "source": "Gold-API + ExchangeRate-API",
-      "sourceDate": "2026-11-29T05:57:27Z"
+      "sourceDate": "2026-11-29T16:27:28Z"
     },
     {
       "code": "",
@@ -141,5 +141,5 @@
       "sourceDate": "Sun, 29 Nov 2026 00:02:31 +0000"
     }
   ],
-  "updatedAt": "2026-11-29T05:57:46.993Z"
+  "updatedAt": "2026-11-29T16:27:30.155Z"
 }
