@@ -8,9 +8,8 @@
       "value": "广州数据暂未获取",
       "change": null,
       "simple": "只展示广州数据，暂未获取到广州单独数据",
-      "period": "广州数据待解析",
+      "period": "暂无",
       "source": "国家统计局",
-      "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965836.html",
       "history": [],
       "historyLabels": []
     },
@@ -19,13 +18,18 @@
       "icon": "🛒",
       "name": "CPI 物价",
       "subtitle": "全国居民消费价格",
-      "value": "数据核验中",
-      "change": null,
-      "simple": "国家统计局公开页面暂未取到",
-      "period": "暂无",
+      "value": "0.7%",
+      "change": 0.7,
+      "simple": "全国居民消费价格同比上涨",
+      "period": "2026年10月",
       "source": "国家统计局",
-      "history": [],
-      "historyLabels": []
+      "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/202611/t20261109_1965795.html",
+      "history": [
+        0.7
+      ],
+      "historyLabels": [
+        "2026-10"
+      ]
     },
     {
       "id": "population",
@@ -221,15 +225,15 @@
       "icon": "💱",
       "name": "人民币汇率",
       "subtitle": "美元 / 人民币",
-      "value": "6.6709",
+      "value": "6.6750",
       "change": null,
       "simple": "公开中间参考汇率",
-      "period": "Sat, 28 Nov 2026 00:02:31 +0000",
+      "period": "Sun, 29 Nov 2026 00:02:31 +0000",
       "source": "ExchangeRate-API",
       "sourceUrl": "https://open.er-api.com/v6/latest/USD",
       "history": [],
       "historyLabels": []
     }
   ],
-  "updatedAt": "2026-11-28T16:21:04.842Z"
+  "updatedAt": "2026-11-29T05:57:55.010Z"
 }

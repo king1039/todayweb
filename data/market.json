@@ -102,7 +102,7 @@
       "code": "AU9999",
       "icon": "🟡",
       "name": "国内黄金",
-      "value": 782.8349015953098,
+      "value": 783.3118129096101,
       "change": null,
       "changePercent": null,
       "simple": "国际现货折算",
@@ -110,7 +110,7 @@
       "history": [],
       "historyLabels": [],
       "source": "Gold-API + ExchangeRate-API",
-      "sourceDate": "2026-11-28T16:19:26Z"
+      "sourceDate": "2026-11-29T05:57:27Z"
     },
     {
       "code": "",
@@ -130,7 +130,7 @@
       "code": "USDCNY",
       "icon": "💵",
       "name": "美元/人民币",
-      "value": 6.670928,
+      "value": 6.674992,
       "change": null,
       "changePercent": null,
       "simple": "公开汇率",
@@ -138,8 +138,8 @@
       "history": [],
       "historyLabels": [],
       "source": "ExchangeRate-API",
-      "sourceDate": "Sat, 28 Nov 2026 00:02:31 +0000"
+      "sourceDate": "Sun, 29 Nov 2026 00:02:31 +0000"
     }
   ],
-  "updatedAt": "2026-11-28T16:19:31.505Z"
+  "updatedAt": "2026-11-29T05:57:46.993Z"
 }
