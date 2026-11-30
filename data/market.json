@@ -4,105 +4,105 @@
       "code": "",
       "icon": "🇺🇸",
       "name": "标普500",
-      "value": 7297.49,
-      "change": 1.6,
-      "changePercent": 1.6,
+      "value": 7355.1,
+      "change": 0.79,
+      "changePercent": 0.79,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "2026-11-27 13:38:39"
+      "sourceDate": "2026-11-30 15:27:00"
     },
     {
       "code": "",
       "icon": "🇺🇸",
       "name": "纳斯达克100",
-      "value": 26726.39,
-      "change": 2.61,
-      "changePercent": 2.61,
+      "value": 27077.79,
+      "change": 1.31,
+      "changePercent": 1.31,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "2026-11-27 14:15:59"
+      "sourceDate": "2026-11-30 15:27:00"
     },
     {
       "code": "",
       "icon": "🇺🇸",
       "name": "道琼斯",
-      "value": 50774.94,
-      "change": 1.18,
-      "changePercent": 1.18,
+      "value": 50969.44,
+      "change": 0.38,
+      "changePercent": 0.38,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "2026-11-27 13:38:45"
+      "sourceDate": "2026-11-30 15:27:00"
     },
     {
       "code": "",
       "icon": "🇨🇳",
       "name": "上证指数",
-      "value": 3664.25,
-      "change": 1.6,
-      "changePercent": 1.6,
+      "value": 3674.49,
+      "change": 1.89,
+      "changePercent": 1.89,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "20261130143803"
+      "sourceDate": "20261130161427"
     },
     {
       "code": "",
       "icon": "🇨🇳",
       "name": "沪深300",
-      "value": 4111.53,
-      "change": 1.19,
-      "changePercent": 1.19,
+      "value": 4114.32,
+      "change": 1.26,
+      "changePercent": 1.26,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "20261130143803"
+      "sourceDate": "20261130161409"
     },
     {
       "code": "",
       "icon": "🇨🇳",
       "name": "科创50",
-      "value": 1418.13,
-      "change": 5.34,
-      "changePercent": 5.34,
+      "value": 1422,
+      "change": 5.63,
+      "changePercent": 5.63,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "20261130143803"
+      "sourceDate": "20261130161409"
     },
     {
       "code": "",
       "icon": "🟡",
       "name": "国际黄金",
-      "value": 3654.33,
-      "change": 0,
-      "changePercent": 0,
+      "value": 3629.67,
+      "change": -0.67,
+      "changePercent": -0.67,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "2026-11-30"
+      "sourceDate": "2026-12-01"
     },
     {
       "code": "AU9999",
       "icon": "🟡",
       "name": "国内黄金",
-      "value": 788.8033972320504,
+      "value": 783.0829386571986,
       "change": null,
       "changePercent": null,
       "simple": "国际现货折算",
@@ -110,21 +110,21 @@
       "history": [],
       "historyLabels": [],
       "source": "Gold-API + ExchangeRate-API",
-      "sourceDate": "2026-11-30T06:37:59Z"
+      "sourceDate": "2026-11-30T20:27:00Z"
     },
     {
       "code": "",
       "icon": "🛢️",
       "name": "原油",
-      "value": 84.34,
-      "change": 1.52,
-      "changePercent": 1.52,
+      "value": 82.73,
+      "change": -0.42,
+      "changePercent": -0.42,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "2026-11-30"
+      "sourceDate": "2026-12-01"
     },
     {
       "code": "USDCNY",
@@ -141,5 +141,5 @@
       "sourceDate": "Mon, 30 Nov 2026 00:02:32 +0000"
     }
   ],
-  "updatedAt": "2026-11-30T06:38:05.415Z"
+  "updatedAt": "2026-11-30T20:27:05.153Z"
 }
