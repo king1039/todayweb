@@ -208,8 +208,8 @@
       "icon": "⛽",
       "name": "油价",
       "subtitle": "WTI 国际原油参考",
-      "value": "$82.73/桶",
-      "change": -0.42,
+      "value": "$85.96/桶",
+      "change": 4.32,
       "simple": "用于参考，不等同于国内92#汽油零售价",
       "period": "2026-12-01",
       "source": "腾讯行情公开接口",
@@ -221,15 +221,15 @@
       "icon": "💱",
       "name": "人民币汇率",
       "subtitle": "美元 / 人民币",
-      "value": "6.6639",
+      "value": "6.6676",
       "change": null,
       "simple": "公开中间参考汇率",
-      "period": "Mon, 30 Nov 2026 00:02:32 +0000",
+      "period": "Tue, 01 Dec 2026 00:02:31 +0000",
       "source": "ExchangeRate-API",
       "sourceUrl": "https://open.er-api.com/v6/latest/USD",
       "history": [],
       "historyLabels": []
     }
   ],
-  "updatedAt": "2026-11-30T20:27:17.151Z"
+  "updatedAt": "2026-12-01T14:42:19.408Z"
 }
