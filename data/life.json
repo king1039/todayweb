@@ -19,13 +19,18 @@
       "icon": "🛒",
       "name": "CPI 物价",
       "subtitle": "全国居民消费价格",
-      "value": "数据核验中",
-      "change": null,
-      "simple": "国家统计局公开页面暂未取到",
-      "period": "暂无",
+      "value": "0.7%",
+      "change": 0.7,
+      "simple": "全国居民消费价格同比上涨",
+      "period": "2026年10月",
       "source": "国家统计局",
-      "history": [],
-      "historyLabels": []
+      "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/202611/t20261109_1965795.html",
+      "history": [
+        0.7
+      ],
+      "historyLabels": [
+        "2026-10"
+      ]
     },
     {
       "id": "population",
@@ -208,10 +213,10 @@
       "icon": "⛽",
       "name": "油价",
       "subtitle": "WTI 国际原油参考",
-      "value": "$82.96/桶",
-      "change": -1.66,
+      "value": "$84.23/桶",
+      "change": 1.3,
       "simple": "用于参考，不等同于国内92#汽油零售价",
-      "period": "2026-12-05",
+      "period": "2026-12-07",
       "source": "腾讯行情公开接口",
       "history": [],
       "historyLabels": []
@@ -221,15 +226,15 @@
       "icon": "💱",
       "name": "人民币汇率",
       "subtitle": "美元 / 人民币",
-      "value": "6.6859",
+      "value": "6.6740",
       "change": null,
       "simple": "公开中间参考汇率",
-      "period": "Sun, 06 Dec 2026 00:02:31 +0000",
+      "period": "Mon, 07 Dec 2026 00:02:31 +0000",
       "source": "ExchangeRate-API",
       "sourceUrl": "https://open.er-api.com/v6/latest/USD",
       "history": [],
       "historyLabels": []
     }
   ],
-  "updatedAt": "2026-12-06T16:32:11.676Z"
+  "updatedAt": "2026-12-07T06:38:46.590Z"
 }
