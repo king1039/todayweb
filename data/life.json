@@ -19,18 +19,13 @@
       "icon": "🛒",
       "name": "CPI 物价",
       "subtitle": "全国居民消费价格",
-      "value": "0.7%",
-      "change": 0.7,
-      "simple": "全国居民消费价格同比上涨",
-      "period": "2026年10月",
+      "value": "数据核验中",
+      "change": null,
+      "simple": "国家统计局公开页面暂未取到",
+      "period": "暂无",
       "source": "国家统计局",
-      "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/202611/t20261109_1965795.html",
-      "history": [
-        0.7
-      ],
-      "historyLabels": [
-        "2026-10"
-      ]
+      "history": [],
+      "historyLabels": []
     },
     {
       "id": "population",
@@ -213,10 +208,10 @@
       "icon": "⛽",
       "name": "油价",
       "subtitle": "WTI 国际原油参考",
-      "value": "$84.23/桶",
-      "change": 1.3,
+      "value": "$81.27/桶",
+      "change": -2.26,
       "simple": "用于参考，不等同于国内92#汽油零售价",
-      "period": "2026-12-07",
+      "period": "2026-12-08",
       "source": "腾讯行情公开接口",
       "history": [],
       "historyLabels": []
@@ -236,5 +231,5 @@
       "historyLabels": []
     }
   ],
-  "updatedAt": "2026-12-07T06:38:46.590Z"
+  "updatedAt": "2026-12-07T20:58:24.091Z"
 }
