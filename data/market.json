@@ -110,7 +110,7 @@
       "history": [],
       "historyLabels": [],
       "source": "Gold-API + ExchangeRate-API",
-      "sourceDate": "2026-12-13T11:57:58Z"
+      "sourceDate": "2026-12-13T22:59:59Z"
     },
     {
       "code": "",
@@ -141,5 +141,5 @@
       "sourceDate": "Sun, 13 Dec 2026 00:02:32 +0000"
     }
   ],
-  "updatedAt": "2026-12-13T11:58:25.572Z"
+  "updatedAt": "2026-12-13T23:00:00.003Z"
 }
