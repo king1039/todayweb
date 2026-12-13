@@ -226,15 +226,15 @@
       "icon": "💱",
       "name": "人民币汇率",
       "subtitle": "美元 / 人民币",
-      "value": "6.6920",
+      "value": "6.6956",
       "change": null,
       "simple": "公开中间参考汇率",
-      "period": "Sat, 12 Dec 2026 00:02:32 +0000",
+      "period": "Sun, 13 Dec 2026 00:02:32 +0000",
       "source": "ExchangeRate-API",
       "sourceUrl": "https://open.er-api.com/v6/latest/USD",
       "history": [],
       "historyLabels": []
     }
   ],
-  "updatedAt": "2026-12-12T23:17:59.156Z"
+  "updatedAt": "2026-12-13T11:58:38.232Z"
 }
