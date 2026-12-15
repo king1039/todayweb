@@ -4,49 +4,63 @@
       "code": "",
       "icon": "🇺🇸",
       "name": "标普500",
-      "value": 6984.58,
-      "change": -1.15,
-      "changePercent": -1.15,
+      "value": 6931.72,
+      "change": -0.76,
+      "changePercent": -0.76,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "2026-12-14 16:53:31"
+      "sourceDate": "2026-12-15 13:39:20"
     },
     {
       "code": "",
       "icon": "🇺🇸",
       "name": "纳斯达克100",
-      "value": 25951.63,
-      "change": -1.37,
-      "changePercent": -1.37,
+      "value": 25924.69,
+      "change": -0.1,
+      "changePercent": -0.1,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "2026-12-14 17:15:59"
+      "sourceDate": "2026-12-15 13:39:20"
     },
     {
       "code": "",
       "icon": "🇺🇸",
       "name": "道琼斯",
-      "value": 48499.55,
-      "change": -1.01,
-      "changePercent": -1.01,
+      "value": 47859.15,
+      "change": -1.32,
+      "changePercent": -1.32,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "2026-12-14 16:53:36"
+      "sourceDate": "2026-12-15 13:39:20"
     },
     {
       "code": "",
       "icon": "🇨🇳",
       "name": "上证指数",
-      "value": 3626.56,
+      "value": 3627.56,
+      "change": -0.14,
+      "changePercent": -0.14,
+      "simple": "",
+      "simpleText": "",
+      "history": [],
+      "historyLabels": [],
+      "source": "腾讯行情",
+      "sourceDate": "20261215161427"
+    },
+    {
+      "code": "",
+      "icon": "🇨🇳",
+      "name": "沪深300",
+      "value": 3991.33,
       "change": -0.17,
       "changePercent": -0.17,
       "simple": "",
@@ -54,55 +68,41 @@
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "20261215115700"
-    },
-    {
-      "code": "",
-      "icon": "🇨🇳",
-      "name": "沪深300",
-      "value": 3983.97,
-      "change": -0.36,
-      "changePercent": -0.36,
-      "simple": "",
-      "simpleText": "",
-      "history": [],
-      "historyLabels": [],
-      "source": "腾讯行情",
-      "sourceDate": "20261215115700"
+      "sourceDate": "20261215161409"
     },
     {
       "code": "",
       "icon": "🇨🇳",
       "name": "科创50",
-      "value": 1341.51,
-      "change": 0.63,
-      "changePercent": 0.63,
+      "value": 1343.8,
+      "change": 0.8,
+      "changePercent": 0.8,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "20261215115700"
+      "sourceDate": "20261215161409"
     },
     {
       "code": "",
       "icon": "🟡",
       "name": "国际黄金",
-      "value": 3693.34,
-      "change": 0.75,
-      "changePercent": 0.75,
+      "value": 3716.47,
+      "change": 1.39,
+      "changePercent": 1.39,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "2026-12-15"
+      "sourceDate": "2026-12-16"
     },
     {
       "code": "AU9999",
       "icon": "🟡",
       "name": "国内黄金",
-      "value": 795.6356285612022,
+      "value": 800.9361093186617,
       "change": null,
       "changePercent": null,
       "simple": "国际现货折算",
@@ -110,21 +110,21 @@
       "history": [],
       "historyLabels": [],
       "source": "Gold-API + ExchangeRate-API",
-      "sourceDate": "2026-12-15T03:57:32Z"
+      "sourceDate": "2026-12-15T18:39:03Z"
     },
     {
       "code": "",
       "icon": "🛢️",
       "name": "原油",
-      "value": 77.55,
-      "change": 0.03,
-      "changePercent": 0.03,
+      "value": 75.78,
+      "change": -2.25,
+      "changePercent": -2.25,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "2026-12-15"
+      "sourceDate": "2026-12-16"
     },
     {
       "code": "USDCNY",
@@ -141,5 +141,5 @@
       "sourceDate": "Tue, 15 Dec 2026 00:02:31 +0000"
     }
   ],
-  "updatedAt": "2026-12-15T03:58:00.388Z"
+  "updatedAt": "2026-12-15T18:39:27.217Z"
 }
