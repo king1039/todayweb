@@ -46,51 +46,51 @@
       "code": "",
       "icon": "🇨🇳",
       "name": "上证指数",
-      "value": 3630.45,
-      "change": 0.08,
-      "changePercent": 0.08,
+      "value": 3622.14,
+      "change": -0.15,
+      "changePercent": -0.15,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "20261216110427"
+      "sourceDate": "20261216161427"
     },
     {
       "code": "",
       "icon": "🇨🇳",
       "name": "沪深300",
-      "value": 3998.69,
-      "change": 0.18,
-      "changePercent": 0.18,
+      "value": 3995.2,
+      "change": 0.1,
+      "changePercent": 0.1,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "20261216110427"
+      "sourceDate": "20261216161409"
     },
     {
       "code": "",
       "icon": "🇨🇳",
       "name": "科创50",
-      "value": 1356.27,
-      "change": 0.93,
-      "changePercent": 0.93,
+      "value": 1343.79,
+      "change": 0,
+      "changePercent": 0,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "20261216110427"
+      "sourceDate": "20261216161409"
     },
     {
       "code": "",
       "icon": "🟡",
       "name": "国际黄金",
-      "value": 3693.51,
-      "change": -0.26,
-      "changePercent": -0.26,
+      "value": 3649.13,
+      "change": -1.46,
+      "changePercent": -1.46,
       "simple": "",
       "simpleText": "",
       "history": [],
@@ -102,7 +102,7 @@
       "code": "AU9999",
       "icon": "🟡",
       "name": "国内黄金",
-      "value": 795.3092854882399,
+      "value": 786.9595201485625,
       "change": null,
       "changePercent": null,
       "simple": "国际现货折算",
@@ -110,15 +110,15 @@
       "history": [],
       "historyLabels": [],
       "source": "Gold-API + ExchangeRate-API",
-      "sourceDate": "2026-12-16T03:04:04Z"
+      "sourceDate": "2026-12-16T11:12:05Z"
     },
     {
       "code": "",
       "icon": "🛢️",
       "name": "原油",
-      "value": 76.23,
-      "change": 0.71,
-      "changePercent": 0.71,
+      "value": 76.49,
+      "change": 1.06,
+      "changePercent": 1.06,
       "simple": "",
       "simpleText": "",
       "history": [],
@@ -141,5 +141,5 @@
       "sourceDate": "Wed, 16 Dec 2026 00:02:31 +0000"
     }
   ],
-  "updatedAt": "2026-12-16T03:04:30.615Z"
+  "updatedAt": "2026-12-16T11:12:10.090Z"
 }
