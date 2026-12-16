@@ -213,10 +213,10 @@
       "icon": "⛽",
       "name": "油价",
       "subtitle": "WTI 国际原油参考",
-      "value": "$76.49/桶",
-      "change": 1.06,
+      "value": "$78.06/桶",
+      "change": 3.14,
       "simple": "用于参考，不等同于国内92#汽油零售价",
-      "period": "2026-12-16",
+      "period": "2026-12-17",
       "source": "腾讯行情公开接口",
       "history": [],
       "historyLabels": []
@@ -236,5 +236,5 @@
       "historyLabels": []
     }
   ],
-  "updatedAt": "2026-12-16T11:12:27.224Z"
+  "updatedAt": "2026-12-16T18:17:15.349Z"
 }
