@@ -19,13 +19,18 @@
       "icon": "🛒",
       "name": "CPI 物价",
       "subtitle": "全国居民消费价格",
-      "value": "数据核验中",
-      "change": null,
-      "simple": "国家统计局公开页面暂未取到",
-      "period": "暂无",
+      "value": "0.6%",
+      "change": 0.6,
+      "simple": "全国居民消费价格同比上涨",
+      "period": "2026年11月",
       "source": "国家统计局",
-      "history": [],
-      "historyLabels": []
+      "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
+      "history": [
+        0.6
+      ],
+      "historyLabels": [
+        "2026-11"
+      ]
     },
     {
       "id": "population",
@@ -68,34 +73,13 @@
       "icon": "👶",
       "name": "出生率",
       "subtitle": "人口自然变化",
-      "value": "6.77‰",
-      "change": 5.946791862284819,
-      "simple": "出生率为每千人出生人数",
-      "period": "2024",
+      "value": "数据核验中",
+      "change": null,
+      "simple": "公开接口暂未返回有效数据",
+      "period": "暂无",
       "source": "世界银行公开数据",
-      "sourceUrl": "https://api.worldbank.org/v2/country/CN/indicator/SP.DYN.CBRT.IN",
-      "history": [
-        13.57,
-        12.64,
-        10.86,
-        10.41,
-        8.52,
-        7.52,
-        6.77,
-        6.39,
-        6.77
-      ],
-      "historyLabels": [
-        "2016",
-        "2017",
-        "2018",
-        "2019",
-        "2020",
-        "2021",
-        "2022",
-        "2023",
-        "2024"
-      ]
+      "history": [],
+      "historyLabels": []
     },
     {
       "id": "death",
@@ -208,10 +192,10 @@
       "icon": "⛽",
       "name": "油价",
       "subtitle": "WTI 国际原油参考",
-      "value": "$81.08/桶",
-      "change": 0.22,
+      "value": "$81.10/桶",
+      "change": 0.24,
       "simple": "用于参考，不等同于国内92#汽油零售价",
-      "period": "2026-12-18",
+      "period": "2026-12-19",
       "source": "腾讯行情公开接口",
       "history": [],
       "historyLabels": []
@@ -221,15 +205,15 @@
       "icon": "💱",
       "name": "人民币汇率",
       "subtitle": "美元 / 人民币",
-      "value": "6.7130",
+      "value": "6.7103",
       "change": null,
       "simple": "公开中间参考汇率",
-      "period": "Fri, 18 Dec 2026 00:02:31 +0000",
+      "period": "Sat, 19 Dec 2026 00:02:31 +0000",
       "source": "ExchangeRate-API",
       "sourceUrl": "https://open.er-api.com/v6/latest/USD",
       "history": [],
       "historyLabels": []
     }
   ],
-  "updatedAt": "2026-12-18T14:24:30.226Z"
+  "updatedAt": "2026-12-19T04:09:53.690Z"
 }
