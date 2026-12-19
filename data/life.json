@@ -73,13 +73,34 @@
       "icon": "👶",
       "name": "出生率",
       "subtitle": "人口自然变化",
-      "value": "数据核验中",
-      "change": null,
-      "simple": "公开接口暂未返回有效数据",
-      "period": "暂无",
+      "value": "6.77‰",
+      "change": 5.946791862284819,
+      "simple": "出生率为每千人出生人数",
+      "period": "2024",
       "source": "世界银行公开数据",
-      "history": [],
-      "historyLabels": []
+      "sourceUrl": "https://api.worldbank.org/v2/country/CN/indicator/SP.DYN.CBRT.IN",
+      "history": [
+        13.57,
+        12.64,
+        10.86,
+        10.41,
+        8.52,
+        7.52,
+        6.77,
+        6.39,
+        6.77
+      ],
+      "historyLabels": [
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
     },
     {
       "id": "death",
@@ -215,5 +236,5 @@
       "historyLabels": []
     }
   ],
-  "updatedAt": "2026-12-19T04:09:53.690Z"
+  "updatedAt": "2026-12-19T13:29:07.326Z"
 }
