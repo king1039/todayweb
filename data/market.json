@@ -4,105 +4,105 @@
       "code": "",
       "icon": "🇺🇸",
       "name": "标普500",
-      "value": 7301.33,
-      "change": 1.46,
-      "changePercent": 1.46,
+      "value": 7324.39,
+      "change": 0.32,
+      "changePercent": 0.32,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "2026-12-18 16:40:32"
+      "sourceDate": "2026-12-21 12:03:20"
     },
     {
       "code": "",
       "icon": "🇺🇸",
       "name": "纳斯达克100",
-      "value": 27826.76,
-      "change": 1.53,
-      "changePercent": 1.53,
+      "value": 27744.8,
+      "change": -0.29,
+      "changePercent": -0.29,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "2026-12-18 17:15:59"
+      "sourceDate": "2026-12-21 12:03:20"
     },
     {
       "code": "",
       "icon": "🇺🇸",
       "name": "道琼斯",
-      "value": 49574.63,
-      "change": 1.23,
-      "changePercent": 1.23,
+      "value": 49681.25,
+      "change": 0.22,
+      "changePercent": 0.22,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "2026-12-18 16:40:41"
+      "sourceDate": "2026-12-21 12:03:20"
     },
     {
       "code": "",
       "icon": "🇨🇳",
       "name": "上证指数",
-      "value": 3632.42,
-      "change": 0.35,
-      "changePercent": 0.35,
+      "value": 3624.26,
+      "change": 0.12,
+      "changePercent": 0.12,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "20261221120500"
+      "sourceDate": "20261221161427"
     },
     {
       "code": "",
       "icon": "🇨🇳",
       "name": "沪深300",
-      "value": 3997.52,
-      "change": 0.17,
-      "changePercent": 0.17,
+      "value": 3987.46,
+      "change": -0.08,
+      "changePercent": -0.08,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "20261221120500"
+      "sourceDate": "20261221161409"
     },
     {
       "code": "",
       "icon": "🇨🇳",
       "name": "科创50",
-      "value": 1346.39,
-      "change": 0.19,
-      "changePercent": 0.19,
+      "value": 1329.98,
+      "change": -1.04,
+      "changePercent": -1.04,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "20261221120500"
+      "sourceDate": "20261221161409"
     },
     {
       "code": "",
       "icon": "🟡",
       "name": "国际黄金",
-      "value": 3653.54,
-      "change": -0.12,
-      "changePercent": -0.12,
+      "value": 3625.73,
+      "change": -0.88,
+      "changePercent": -0.88,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "2026-12-21"
+      "sourceDate": "2026-12-22"
     },
     {
       "code": "AU9999",
       "icon": "🟡",
       "name": "国内黄金",
-      "value": 788.2532780636316,
+      "value": 782.043850668133,
       "change": null,
       "changePercent": null,
       "simple": "国际现货折算",
@@ -110,21 +110,21 @@
       "history": [],
       "historyLabels": [],
       "source": "Gold-API + ExchangeRate-API",
-      "sourceDate": "2026-12-21T04:20:03Z"
+      "sourceDate": "2026-12-21T17:03:04Z"
     },
     {
       "code": "",
       "icon": "🛢️",
       "name": "原油",
-      "value": 81.34,
-      "change": 0.81,
-      "changePercent": 0.81,
+      "value": 81.25,
+      "change": 0.69,
+      "changePercent": 0.69,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "2026-12-21"
+      "sourceDate": "2026-12-22"
     },
     {
       "code": "USDCNY",
@@ -141,5 +141,5 @@
       "sourceDate": "Mon, 21 Dec 2026 00:02:31 +0000"
     }
   ],
-  "updatedAt": "2026-12-21T04:20:07.646Z"
+  "updatedAt": "2026-12-21T17:03:30.828Z"
 }
