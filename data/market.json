@@ -46,63 +46,63 @@
       "code": "",
       "icon": "🇨🇳",
       "name": "上证指数",
-      "value": 3619.74,
-      "change": 0.1,
-      "changePercent": 0.1,
+      "value": 3632.42,
+      "change": 0.35,
+      "changePercent": 0.35,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "20261218161427"
+      "sourceDate": "20261221120500"
     },
     {
       "code": "",
       "icon": "🇨🇳",
       "name": "沪深300",
-      "value": 3990.7,
-      "change": -0.05,
-      "changePercent": -0.05,
+      "value": 3997.52,
+      "change": 0.17,
+      "changePercent": 0.17,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "20261218161409"
+      "sourceDate": "20261221120500"
     },
     {
       "code": "",
       "icon": "🇨🇳",
       "name": "科创50",
-      "value": 1343.9,
-      "change": 0.28,
-      "changePercent": 0.28,
+      "value": 1346.39,
+      "change": 0.19,
+      "changePercent": 0.19,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "20261218161409"
+      "sourceDate": "20261221120500"
     },
     {
       "code": "",
       "icon": "🟡",
       "name": "国际黄金",
-      "value": 3658.02,
-      "change": -0.99,
-      "changePercent": -0.99,
+      "value": 3653.54,
+      "change": -0.12,
+      "changePercent": -0.12,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "2026-12-19"
+      "sourceDate": "2026-12-21"
     },
     {
       "code": "AU9999",
       "icon": "🟡",
       "name": "国内黄金",
-      "value": 789.5055258500877,
+      "value": 788.2532780636316,
       "change": null,
       "changePercent": null,
       "simple": "国际现货折算",
@@ -110,27 +110,27 @@
       "history": [],
       "historyLabels": [],
       "source": "Gold-API + ExchangeRate-API",
-      "sourceDate": "2026-12-20T13:38:31Z"
+      "sourceDate": "2026-12-21T04:20:03Z"
     },
     {
       "code": "",
       "icon": "🛢️",
       "name": "原油",
-      "value": 81.1,
-      "change": 0.24,
-      "changePercent": 0.24,
+      "value": 81.34,
+      "change": 0.81,
+      "changePercent": 0.81,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "2026-12-19"
+      "sourceDate": "2026-12-21"
     },
     {
       "code": "USDCNY",
       "icon": "💵",
       "name": "美元/人民币",
-      "value": 6.713517,
+      "value": 6.708389,
       "change": null,
       "changePercent": null,
       "simple": "公开汇率",
@@ -138,8 +138,8 @@
       "history": [],
       "historyLabels": [],
       "source": "ExchangeRate-API",
-      "sourceDate": "Sun, 20 Dec 2026 00:02:31 +0000"
+      "sourceDate": "Mon, 21 Dec 2026 00:02:31 +0000"
     }
   ],
-  "updatedAt": "2026-12-20T13:38:58.239Z"
+  "updatedAt": "2026-12-21T04:20:07.646Z"
 }
