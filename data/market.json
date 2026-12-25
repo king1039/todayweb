@@ -46,43 +46,43 @@
       "code": "",
       "icon": "🇨🇳",
       "name": "上证指数",
-      "value": 3568.51,
-      "change": -0.42,
-      "changePercent": -0.42,
+      "value": 3557.74,
+      "change": -0.72,
+      "changePercent": -0.72,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "20261225120500"
+      "sourceDate": "20261225161427"
     },
     {
       "code": "",
       "icon": "🇨🇳",
       "name": "沪深300",
-      "value": 3910.42,
-      "change": -0.49,
-      "changePercent": -0.49,
+      "value": 3902.84,
+      "change": -0.68,
+      "changePercent": -0.68,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "20261225120500"
+      "sourceDate": "20261225161409"
     },
     {
       "code": "",
       "icon": "🇨🇳",
       "name": "科创50",
-      "value": 1230.92,
-      "change": -2.54,
-      "changePercent": -2.54,
+      "value": 1234.62,
+      "change": -2.25,
+      "changePercent": -2.25,
       "simple": "",
       "simpleText": "",
       "history": [],
       "historyLabels": [],
       "source": "腾讯行情",
-      "sourceDate": "20261225120500"
+      "sourceDate": "20261225161409"
     },
     {
       "code": "",
@@ -110,7 +110,7 @@
       "history": [],
       "historyLabels": [],
       "source": "Gold-API + ExchangeRate-API",
-      "sourceDate": "2026-12-25T04:53:41Z"
+      "sourceDate": "2026-12-25T15:00:12Z"
     },
     {
       "code": "",
@@ -141,5 +141,5 @@
       "sourceDate": "Fri, 25 Dec 2026 00:02:31 +0000"
     }
   ],
-  "updatedAt": "2026-12-25T04:54:04.685Z"
+  "updatedAt": "2026-12-25T15:00:26.446Z"
 }
