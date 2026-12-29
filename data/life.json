@@ -10,6 +10,7 @@
       "simple": "只展示广州数据，暂未获取到广州单独数据",
       "period": "暂无",
       "source": "国家统计局",
+      "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/",
       "history": [],
       "historyLabels": []
     },
@@ -20,9 +21,10 @@
       "subtitle": "全国居民消费价格",
       "value": "数据核验中",
       "change": null,
-      "simple": "国家统计局公开页面暂未取到",
+      "simple": "公开接口暂未解析有效数值",
       "period": "暂无",
       "source": "国家统计局",
+      "sourceUrl": "https://www.stats.gov.cn/sj/zxfb/",
       "history": [],
       "historyLabels": []
     },
@@ -207,8 +209,8 @@
       "icon": "⛽",
       "name": "油价",
       "subtitle": "WTI 国际原油参考",
-      "value": "$80.89/桶",
-      "change": 1.26,
+      "value": "$80.06/桶",
+      "change": 0.21,
       "simple": "用于参考，不等同于国内92#汽油零售价",
       "period": "2026-12-29",
       "source": "腾讯行情公开接口",
@@ -230,5 +232,5 @@
       "historyLabels": []
     }
   ],
-  "updatedAt": "2026-12-29T06:10:32.596Z"
+  "updatedAt": "2026-12-29T15:54:52.121Z"
 }
