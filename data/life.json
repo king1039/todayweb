@@ -222,15 +222,15 @@
       "icon": "💱",
       "name": "人民币汇率",
       "subtitle": "美元 / 人民币",
-      "value": "6.6763",
+      "value": "6.6795",
       "change": null,
       "simple": "公开中间参考汇率",
-      "period": "Fri, 01 Jan 2027 00:02:31 +0000",
+      "period": "Sat, 02 Jan 2027 00:02:31 +0000",
       "source": "ExchangeRate-API",
       "sourceUrl": "https://open.er-api.com/v6/latest/USD",
       "history": [],
       "historyLabels": []
     }
   ],
-  "updatedAt": "2027-01-01T15:58:03.109Z"
+  "updatedAt": "2027-01-02T05:06:08.559Z"
 }
